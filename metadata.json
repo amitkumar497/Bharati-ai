@@ -1,0 +1,6 @@
+{
+  "name": "BharatAI",
+  "description": "Multilingual AI conversational assistant for Indian users combining chat, reasoning, file understanding, voice, web research, and coding assistance.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
